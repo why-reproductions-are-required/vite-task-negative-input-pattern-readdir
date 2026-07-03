@@ -2,3 +2,5 @@ node_modules
 .vite
 assets/generated.txt
 direct.txt
+
+install.log
