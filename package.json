@@ -1,0 +1,15 @@
+{
+  "name": "vite-task-negative-pattern-readdir-repro",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "vite-plus": "0.2.2"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "11.9.0",
+      "onFail": "download"
+    }
+  }
+}
